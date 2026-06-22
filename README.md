@@ -3,7 +3,7 @@
 An end-to-end, real-time Full-Stack AI application designed to evaluate athletic form and combat striking posture. The system captures live video streams, applies vector trigonometry to identify posture errors, logs violations securely into an SQL database, and displays simple corrective guides on a custom web dashboard.
 
 ## 📺 Project Demo Video
-*👉 [Replace this text with a link to your 60-second recorded screen demo video!]*
+*👉 [60-second recorded screen demo video!]*
 
 ## 🚀 Key Features Built From Scratch
 
